@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sector-rotation"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "yfinance>=0.2.40",
+    "pyarrow>=15.0",
+    "scipy>=1.13",
+    "pandas-ta>=0.3.14b",
+    "vectorbt>=0.26",
+    "plotly>=5.20",
+    "streamlit>=1.35",
+    "matplotlib>=3.9",
+    "Pillow>=10.3",
+    "python-dotenv>=1.0",
+    "pydantic-settings>=2.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

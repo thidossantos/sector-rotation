@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+data/raw/*.parquet
+data/processed/*.parquet
+output/cards/*.png
+output/charts/*.png
+output/alerts/*.txt
+.DS_Store
